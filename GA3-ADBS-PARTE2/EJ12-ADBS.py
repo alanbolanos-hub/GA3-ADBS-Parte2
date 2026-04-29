@@ -1,3 +1,7 @@
+import pyfiglet
+
+titulo = pyfiglet.figlet_format("Alan")
+print(titulo)
 frase = input("Introduce una frase: ")
 letra = input("Introduce una letra: ")
 contador = 0

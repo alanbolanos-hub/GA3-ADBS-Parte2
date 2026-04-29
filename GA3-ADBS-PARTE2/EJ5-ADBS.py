@@ -1,3 +1,7 @@
+import pyfiglet
+
+titulo = pyfiglet.figlet_format("Alan")
+print(titulo)
 anual = float(input("¿Cantidad a invertir? "))
 interes = float(input("¿Interés porcentual anual? "))
 anios = int(input("¿Años?"))
